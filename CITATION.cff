@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: "FARI: Robust One-Step Inversion for Watermarking in Diffusion Models"
+message: "If you use this software, please cite the paper below."
+type: software
+authors:
+  - family-names: Yang
+    given-names: Jindong
+  - family-names: Fang
+    given-names: Han
+  - family-names: Zhang
+    given-names: Weiming
+  - family-names: Yu
+    given-names: Nenghai
+  - family-names: Chen
+    given-names: Kejiang
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "FARI: Robust One-Step Inversion for Watermarking in Diffusion Models"
+  authors:
+    - family-names: Yang
+      given-names: Jindong
+    - family-names: Fang
+      given-names: Han
+    - family-names: Zhang
+      given-names: Weiming
+    - family-names: Yu
+      given-names: Nenghai
+    - family-names: Chen
+      given-names: Kejiang
+  year: 2026
+  booktitle: "The Thirteenth International Conference on Learning Representations"
+  url: "https://openreview.net/forum?id=YiGdNowqj6"
